@@ -1,0 +1,66 @@
+# General
+.DS_Store
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Cursor AI specific
+.cursor/
+.cursorrules
+
+# Personal notes and docs (optional)
+notes/
+docs/personal/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+Thumbs.db
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependencies
+node_modules/
+
+# Build outputs
+build/
+dist/
+.next/
+out/
+
+# Generated files
+gen/
+*.pb.go
+*_grpc.pb.go
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+main
+go.work
+
+# Testing
+coverage/
+*.lcov
+test-results/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/

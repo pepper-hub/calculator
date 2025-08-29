@@ -1,0 +1,32 @@
+syntax = "proto3";
+
+package calculator.v1;
+
+option go_package = "calculator-backend/gen/proto/calculator/v1;calculatorv1";
+
+// Calculator service for basic arithmetic operations
+service CalculatorService {
+  // Add two numbers
+  rpc Add(CalculateRequest) returns (CalculateResponse);
+  
+  // Subtract two numbers
+  rpc Subtract(CalculateRequest) returns (CalculateResponse);
+  
+  // Multiply two numbers
+  rpc Multiply(CalculateRequest) returns (CalculateResponse);
+  
+  // Divide two numbers
+  rpc Divide(CalculateRequest) returns (CalculateResponse);
+}
+
+// Request message for calculations
+message CalculateRequest {
+  double a = 1;
+  double b = 2;
+}
+
+// Response message for calculations
+message CalculateResponse {
+  double result = 1;
+  string error = 2;
+}
